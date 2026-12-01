@@ -1,4 +1,4 @@
-# Data Science & AI Research Portfolio
+# Data Science & ML Research Portfolio
 
 Welcome to the repository hosting my personal research and data science portfolio. This site showcases my academic contributions to Artificial Intelligence, specifically Multi-Agent Reinforcement Learning (MARL), alongside industry applications across causal inference, blockchain analytics, recommender systems, and MLOps.
 
